@@ -216,16 +216,16 @@ Deno.serve(async (req: Request) => {
   }
 
   const serverPlans: Record<number, Record<string, { count: number; amount: number }>> = {
-    100000: { weekly: { count: 20, amount: 12000 }, fortnightly: { count: 10, amount: 23000 }, monthly: { count: 5, amount: 45000 } },
-    200000: { weekly: { count: 20, amount: 23000 }, fortnightly: { count: 10, amount: 45000 }, monthly: { count: 5, amount: 90000 } },
-    300000: { weekly: { count: 20, amount: 34000 }, fortnightly: { count: 10, amount: 68000 }, monthly: { count: 5, amount: 135000 } },
-    400000: { weekly: { count: 20, amount: 45000 }, fortnightly: { count: 10, amount: 90000 }, monthly: { count: 5, amount: 180000 } },
-    500000: { weekly: { count: 20, amount: 57000 }, fortnightly: { count: 10, amount: 113000 }, monthly: { count: 5, amount: 225000 } },
-    600000: { weekly: { count: 20, amount: 68000 }, fortnightly: { count: 10, amount: 135000 }, monthly: { count: 5, amount: 270000 } },
-    700000: { weekly: { count: 20, amount: 79000 }, fortnightly: { count: 10, amount: 158000 }, monthly: { count: 5, amount: 315000 } },
-    800000: { weekly: { count: 20, amount: 90000 }, fortnightly: { count: 10, amount: 180000 }, monthly: { count: 5, amount: 360000 } },
-    900000: { weekly: { count: 20, amount: 102000 }, fortnightly: { count: 10, amount: 203000 }, monthly: { count: 5, amount: 405000 } },
-    1000000: { weekly: { count: 20, amount: 113000 }, fortnightly: { count: 10, amount: 225000 }, monthly: { count: 5, amount: 450000 } },
+    100000: { weekly: { count: 20, amount: 12000 }, fortnightly: { count: 10, amount: 24000 }, monthly: { count: 5, amount: 47000 } },
+    200000: { weekly: { count: 20, amount: 24000 }, fortnightly: { count: 10, amount: 47000 }, monthly: { count: 5, amount: 94000 } },
+    300000: { weekly: { count: 20, amount: 36000 }, fortnightly: { count: 10, amount: 71000 }, monthly: { count: 5, amount: 141000 } },
+    400000: { weekly: { count: 20, amount: 47000 }, fortnightly: { count: 10, amount: 94000 }, monthly: { count: 5, amount: 188000 } },
+    500000: { weekly: { count: 20, amount: 59000 }, fortnightly: { count: 10, amount: 118000 }, monthly: { count: 5, amount: 235000 } },
+    600000: { weekly: { count: 20, amount: 71000 }, fortnightly: { count: 10, amount: 141000 }, monthly: { count: 5, amount: 282000 } },
+    700000: { weekly: { count: 20, amount: 83000 }, fortnightly: { count: 10, amount: 165000 }, monthly: { count: 5, amount: 329000 } },
+    800000: { weekly: { count: 20, amount: 94000 }, fortnightly: { count: 10, amount: 188000 }, monthly: { count: 5, amount: 376000 } },
+    900000: { weekly: { count: 20, amount: 106000 }, fortnightly: { count: 10, amount: 212000 }, monthly: { count: 5, amount: 423000 } },
+    1000000: { weekly: { count: 20, amount: 118000 }, fortnightly: { count: 10, amount: 235000 }, monthly: { count: 5, amount: 470000 } },
   };
   const expectedPlan = serverPlans[loanAmount]?.[String(loanFrequency)];
   const expectedCount = expectedPlan?.count ?? 0;
